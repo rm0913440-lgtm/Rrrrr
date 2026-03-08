@@ -1,0 +1,30 @@
+-- ✨ Halo Spawner GUI ✨ --
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local TextBox = Instance.new("TextBox")
+local SpawnButton = Instance.new("TextButton")
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+Frame.Size = UDim2.fromScale(0.3, 0.2)
+Frame.Position = UDim2.fromScale(0.35, 0.4)
+Frame.BackgroundColor3 = Color3.fromRGB(45, 45, 70)
+Frame.BorderSizePixel = 0
+Frame.Parent = ScreenGui
+
+TextLabel.Text = "Halo Spawner"
+TextLabel.Size=UDim2.fromScale(1, 0.3)
+TextLabel.BackgroundTransparency=1
+TextLabel.TextColor3=Color3.fromRGB(255,220,80)
+TextLabel.Font="Fantasy"
+TextLabel.Parent=Frame
+
+TextBox.PlaceholderText="Enter halo name..."
+TextBox.Position=UDim2.fromScale(0.1, 0.4)
+TextBox.Size=UDim2.fromScale(0.8,  (nil,nil))
+Box.TextEditable=true
+Box.ClearTextOnFocus=false
+
+SpawnButt.ButtonSizeY ScaleFromCenter()
+button parent frame button background color green
